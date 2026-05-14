@@ -2,6 +2,7 @@
 #define __LIBS_STRING_H__
 
 #include <defs.h>
+#include <iostream>
 
 size_t strlen(const char *s);
 size_t strnlen(const char *s, size_t len);
